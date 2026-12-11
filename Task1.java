@@ -1,5 +1,4 @@
 import java.util.Arrays;
-
 public class Task1 {
     public static void main(String[] args) {
         int[] arr={-1,0,1,2,4,-1,-1};
